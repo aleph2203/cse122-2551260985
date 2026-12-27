@@ -1,0 +1,137 @@
+:root {
+    color-scheme: light;
+    --page-background: #fffaf4;
+    --accent: #E65100;
+    --specialty-border: #2E7D32;
+    --specialty-background: #f4fbf4;
+    --text-color: #30271f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 20px;
+    background: var(--page-background);
+    color: var(--text-color);
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.55;
+}
+
+.page {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.food-article {
+    width: 100%;
+}
+
+.article-header {
+    margin-bottom: 14px;
+}
+
+.article-header h1 {
+    margin: 0;
+    color: var(--accent);
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.article-header h1 span {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.6em;
+    font-weight: 400;
+}
+
+.article-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.article-copy p {
+    margin: 0 0 14px;
+    font-size: 15px;
+    text-align: justify;
+}
+
+.article-copy p:first-of-type::first-letter {
+    float: left;
+    margin: 1px 5px 0 0;
+    color: var(--accent);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 0.82;
+}
+
+.article-image {
+    margin: 0;
+}
+
+.article-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.specialty-box {
+    margin-top: 20px;
+    padding: 16px 20px;
+    border: 2px solid var(--specialty-border);
+    border-radius: 8px;
+    background: var(--specialty-background);
+}
+
+.specialty-box h2 {
+    margin: 0 0 8px;
+    color: var(--specialty-border);
+    font-size: 17px;
+    font-style: italic;
+    font-weight: 700;
+}
+
+.specialty-box ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+    row-gap: 4px;
+    margin: 0;
+    padding-left: 18px;
+    font-size: 14px;
+}
+
+@media (max-width: 620px) {
+    body {
+        padding: 24px 16px;
+    }
+
+    .article-layout {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .article-image {
+        max-width: 420px;
+    }
+}
+
+@media (max-width: 420px) {
+    .specialty-box ul {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: light;
+    }
+}

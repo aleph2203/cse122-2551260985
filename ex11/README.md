@@ -53,13 +53,3 @@ Không cần cài đặt thư viện hoặc chạy máy chủ riêng.
 6. Hình 6. Động Phong Nha.
 
 Ảnh trong thư mục `images` là ảnh minh họa được tạo cho bài tập; không phải ảnh gốc do giảng viên cung cấp.
-
-## 6. Tác giả
-
-- Họ và tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Môn học: CSE122 – HTML5 cơ bản và thẻ ngữ nghĩa
-
-## 7. Ảnh demo
-
-Ảnh kết quả sau khi mở trang bằng trình duyệt được lưu tại `ex11/screenshots/ket-qua.png`.

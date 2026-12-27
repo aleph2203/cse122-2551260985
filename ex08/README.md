@@ -54,11 +54,3 @@ cse122-ma-sinh-vien/
 Ảnh dưới đây được chụp từ trang HTML đã kết xuất bằng Chromium ở khung nhìn desktop.
 
 ![Ảnh demo giao diện Bài 08](ex08/screenshots/ket-qua.png)
-
-## 7. Tác giả
-- Họ và tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Học phần: CSE122 – Lập trình Web
-
-## 8. Tài nguyên hình ảnh
-Các ảnh minh họa trong thư mục `images/` được tạo riêng cho bài thực hành để minh họa đúng chủ đề từng bài viết. Nếu giảng viên cung cấp bộ ảnh gốc, thay các ảnh này bằng ảnh gốc nhưng giữ nguyên tên tệp.

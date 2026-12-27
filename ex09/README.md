@@ -50,16 +50,6 @@ Không cần cài đặt thêm phần mềm hoặc chạy máy chủ.
 
 Thông tin mẫu trong đề được giữ nguyên: Nguyễn Văn An, Sinh viên CNTT – K67; email `an.nv@tlu.edu.vn`; số điện thoại `0987 654 321`; Hà Nội; GitHub `github.com/annv`. Các mục nội dung gồm Giới thiệu, Kỹ năng, Học vấn và Liên kết.
 
-## 7. Ảnh demo
-
-Ảnh xem trước được kết xuất từ HTML/CSS nằm tại `ex09/screenshots/ket-qua.png`. Hãy mở `index.html` bằng Chrome hoặc Edge để kiểm tra trực tiếp trước khi nộp.
-
-## 8. Thông tin tác giả
-
-- Họ tên: [Điền họ tên sinh viên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Môn học: CSE122 – Lập trình Web
-- Bài thực hành: Bài 09 – CV Online
 
 
 ![Ảnh xem trước giao diện CV](ex09/screenshots/ket-qua.png)

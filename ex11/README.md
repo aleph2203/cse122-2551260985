@@ -1,30 +1,10 @@
 # Bài 11 – Thư viện ảnh danh thắng Việt Nam
 
-## 1. Giới thiệu
+## Giới thiệu
 
 Bài tập xây dựng trang **Thư viện ảnh Việt Nam** bằng HTML5 và CSS3. Trang giới thiệu sáu danh thắng tiêu biểu, sử dụng các thẻ ngữ nghĩa `figure` và `figcaption` để nhóm hình ảnh với chú thích tương ứng.
 
-## 2. Cấu trúc thư mục
-
-```text
-cse122-ma-sinh-vien/
-├── README.md
-└── ex11/
-    ├── index.html
-    ├── css/
-    │   └── style.css
-    ├── images/
-    │   ├── 1-vinh-ha-long.jpg
-    │   ├── 2-son-doong.jpg
-    │   ├── 3-thac-ban-gioc.jpg
-    │   ├── 4-fansipan.jpg
-    │   ├── 5-mekong.jpg
-    │   └── 6-phong-nha.jpg
-    └── screenshots/
-        └── ket-qua.png
-```
-
-## 3. Cách chạy
+## Cách chạy
 
 1. Giải nén thư mục bài tập.
 2. Mở `ex11/index.html` bằng trình duyệt Chrome, Edge hoặc Firefox.
@@ -32,7 +12,7 @@ cse122-ma-sinh-vien/
 
 Không cần cài đặt thư viện hoặc chạy máy chủ riêng.
 
-## 4. Thông số kỹ thuật
+## Thông số kỹ thuật
 
 - Nền trang: `#0f172a`; chữ chính: `#e2e8f0`; chữ phụ: `#94a3b8`.
 - Khung thư viện: rộng tối đa `1000px`, căn giữa bằng `margin: 0 auto`.
@@ -43,7 +23,7 @@ Không cần cài đặt thư viện hoặc chạy máy chủ riêng.
 - Có media query để bố cục thích ứng với màn hình vừa và nhỏ.
 - Mỗi ảnh khai báo `alt`, `width` và `height` ngay trong HTML.
 
-## 5. Danh sách hình ảnh
+## Danh sách hình ảnh
 
 1. Hình 1. Vịnh Hạ Long.
 2. Hình 2. Hang Sơn Đoòng.

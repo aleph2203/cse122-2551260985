@@ -1,0 +1,210 @@
+:root {
+    --color-page: #f5f3ff;
+    --color-white: #ffffff;
+    --color-primary: #6d28d9;
+    --color-border: #ede9fe;
+    --color-done: #f6f2fd;
+    --color-muted: #9ca3af;
+    --color-delete-bg: #fde2e2;
+    --color-delete-text: #b91c1c;
+    --color-text: #1f2937;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 40px 16px;
+    background: var(--color-page);
+    color: var(--color-text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.ung-dung {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--color-white);
+    border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+.thanh-tieu-de {
+    padding: 18px 24px;
+    background: var(--color-primary);
+    color: var(--color-white);
+}
+
+.thanh-tieu-de h1 {
+    margin: 0 0 5px;
+    font-size: 21px;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.thanh-tieu-de p {
+    margin: 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.thanh-nhap {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid #f3f0fa;
+}
+
+.thanh-nhap input {
+    flex: 1;
+    min-width: 0;
+    height: 42px;
+    padding: 0 13px;
+    border: 1px solid #d8d3e5;
+    border-radius: 7px;
+    outline: none;
+    color: var(--color-text);
+    font: inherit;
+    font-size: 14px;
+}
+
+.thanh-nhap input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.12);
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.nut-them {
+    min-width: 86px;
+    padding: 0 17px;
+    border: 0;
+    border-radius: 7px;
+    background: var(--color-primary);
+    color: var(--color-white);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nut-them:hover {
+    background: #5b21b6;
+}
+
+.noi-dung {
+    padding: 0 24px 18px;
+}
+
+.danh-sach {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.danh-sach li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 52px;
+    padding: 10px 4px;
+    border-bottom: 1px dashed var(--color-border);
+    background: var(--color-white);
+}
+
+.danh-sach li.done {
+    background: var(--color-done);
+}
+
+.o-danh-dau {
+    flex: 0 0 22px;
+    width: 22px;
+    height: 22px;
+    margin: 0;
+    accent-color: var(--color-primary);
+    cursor: pointer;
+}
+
+.ten-cong-viec {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.done .ten-cong-viec {
+    color: var(--color-muted);
+    text-decoration: line-through;
+}
+
+.nut-xoa {
+    flex: 0 0 auto;
+    padding: 5px 12px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--color-delete-bg);
+    color: var(--color-delete-text);
+    font-size: 12px;
+}
+
+.nut-xoa:hover {
+    background: #fecaca;
+}
+
+.chan-danh-sach {
+    margin: 18px 0 0;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .thanh-tieu-de,
+    .thanh-nhap {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .noi-dung {
+        padding-right: 16px;
+        padding-left: 16px;
+    }
+
+    .thanh-tieu-de h1 {
+        font-size: 19px;
+    }
+
+    .nut-them {
+        min-width: 72px;
+        padding: 0 12px;
+    }
+}

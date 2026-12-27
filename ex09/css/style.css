@@ -1,0 +1,184 @@
+/* Cai dat chung */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263746;
+    background: #f0f4f8;
+}
+
+/* Khung CV: kich thuoc va bo cuc theo de bai */
+.trang-cv {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.the-cv {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    width: 860px;
+    max-width: 100%;
+    min-height: 320px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(28, 55, 82, 0.12);
+}
+
+/* Cot thong tin ben trai */
+.cot-trai {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 24px;
+    color: #ffffff;
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+}
+
+.avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    height: 110px;
+    flex: 0 0 110px;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #1565C0;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.cot-trai h1 {
+    margin: 10px 0 3px;
+    color: #ffffff;
+    font-size: 19px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.chuc-danh {
+    margin: 0 0 18px;
+    font-size: 12px;
+    text-align: center;
+}
+
+.thong-tin-lien-he {
+    width: 100%;
+    margin: 0;
+    font-size: 11px;
+    font-style: normal;
+    line-height: 1.55;
+}
+
+.thong-tin-lien-he p {
+    margin: 0 0 7px;
+    overflow-wrap: anywhere;
+}
+
+.thong-tin-lien-he span {
+    display: inline-block;
+    width: 15px;
+    text-align: center;
+}
+
+.cot-trai a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.cot-trai a:hover,
+.cot-trai a:focus-visible {
+    text-decoration: underline;
+}
+
+/* Cot noi dung ben phai */
+.cot-phai {
+    min-width: 0;
+    padding: 18px 22px 16px;
+    background: #ffffff;
+}
+
+.muc-cv {
+    margin: 0 0 12px;
+}
+
+.cot-phai h2 {
+    margin: 0 0 7px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #e3ebf5;
+    color: #1565C0;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.cot-phai p {
+    margin: 0;
+    color: #344454;
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+/* Chip ky nang */
+.danh-sach-ky-nang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.ky-nang {
+    display: inline-block;
+    padding: 5px 14px;
+    border-radius: 999px;
+    background: #e3f0ff;
+    color: #0d3f7a;
+    font-size: 10px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.lien-ket-ca-nhan {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    font-size: 11px;
+}
+
+.lien-ket-ca-nhan a {
+    color: #1565C0;
+}
+
+.muc-cuoi {
+    margin-bottom: 0;
+}
+
+/* Dieu chinh cho man hinh nho, giu nguyen kich thuoc desktop theo de */
+@media (max-width: 640px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .the-cv {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .cot-trai {
+        padding: 24px 22px;
+    }
+
+    .thong-tin-lien-he {
+        max-width: 260px;
+    }
+
+    .cot-phai {
+        padding: 22px;
+    }
+}

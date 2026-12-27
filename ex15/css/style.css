@@ -1,0 +1,159 @@
+:root {
+    --calculator-background: #111827;
+    --screen-background: #022c22;
+    --screen-text: #4ade80;
+    --number-background: #25313f;
+    --operator-background: #0d6efd;
+    --equals-background: #16a34a;
+    --clear-background: #dc2626;
+    --text-color: #f8fafc;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background: #e5e7eb;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.trang-chu {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.tieu-de {
+    margin: 0;
+    color: #1f2937;
+    font-size: 24px;
+    text-align: center;
+}
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    padding: 18px;
+    border-radius: 16px;
+    background: var(--calculator-background);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    min-height: 104px;
+    margin-bottom: 16px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+    border-radius: 8px;
+    background: var(--screen-background);
+    color: var(--screen-text);
+    font-family: "Courier New", monospace;
+    text-align: right;
+}
+
+.phep-tinh {
+    min-height: 22px;
+    overflow: hidden;
+    font-size: 16px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.ket-qua {
+    display: block;
+    min-height: 40px;
+    overflow: hidden;
+    font-size: 34px;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.luoi-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
+
+.phim {
+    min-width: 0;
+    height: 54px;
+    border: 0;
+    border-radius: 7px;
+    color: var(--text-color);
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 120ms ease, transform 120ms ease;
+}
+
+.phim:hover {
+    filter: brightness(1.16);
+}
+
+.phim:active {
+    transform: scale(0.96);
+}
+
+.phim:focus-visible {
+    outline: 3px solid #facc15;
+    outline-offset: 2px;
+}
+
+.so {
+    background: var(--number-background);
+}
+
+.op {
+    background: var(--operator-background);
+}
+
+.xoa {
+    background: var(--clear-background);
+}
+
+.bang {
+    background: var(--equals-background);
+}
+
+.rong {
+    grid-column: span 2;
+}
+
+.huong-dan {
+    margin: 0;
+    color: #4b5563;
+    font-size: 13px;
+    text-align: center;
+}
+
+@media (max-width: 360px) {
+    .may-tinh {
+        padding: 14px;
+    }
+
+    .phim {
+        height: 50px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

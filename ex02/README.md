@@ -47,12 +47,3 @@ cse122-ma-sinh-vien/
 
 Ảnh kết quả được lưu tại `ex02/screenshots/ket-qua.png`.
 
-## 7. Thông tin sinh viên
-
-- Họ và tên: [Điền họ và tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Học phần: HTML5 Cơ bản & Thẻ Ngữ Nghĩa
-
-## 8. Ghi chú tài nguyên
-
-Ảnh `greatwall.jpg` được trích từ ảnh mẫu trong PDF đề bài do chưa có tệp ảnh gốc riêng. Nếu giảng viên cung cấp ảnh gốc, hãy thay ảnh nhưng giữ nguyên tên tệp và đường dẫn.

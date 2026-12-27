@@ -1,0 +1,179 @@
+/* CAU TRUC TONG THE */
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    background: #f1f6fa;
+    color: #263746;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.trang-tin {
+    width: 100%;
+    max-width: 1040px;
+    min-height: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    border: 1px solid #e1eaf2;
+    border-bottom: 3px solid #1668C1;
+}
+
+/* DAU TRANG */
+.dau-trang {
+    padding: 16px 18px 10px;
+    border-bottom: 3px solid #1668C1;
+}
+
+.dau-trang h1 {
+    margin: 0;
+    color: #1668C1;
+    font-size: 24px;
+    line-height: 1.3;
+}
+
+/* BO CUC HAI COT */
+.khung-chinh {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    min-height: 820px;
+}
+
+/* MENU DOC */
+.menu-doc {
+    padding: 18px 14px;
+    background: #f7fafd;
+    border-right: 1px solid #dce6f2;
+}
+
+.menu-doc h2 {
+    margin: 0 0 10px;
+    color: #7b8b9a;
+    font-size: 10px;
+    font-weight: normal;
+    letter-spacing: 0.5px;
+}
+
+.menu-doc a {
+    display: block;
+    padding: 5px 0;
+    color: #35658e;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.menu-doc a:hover,
+.menu-doc a:focus {
+    color: #1668C1;
+    text-decoration: underline;
+}
+
+/* NOI DUNG CHINH */
+.noi-dung-chinh {
+    position: relative;
+    padding: 18px 18px 22px;
+}
+
+.anchor-target {
+    position: relative;
+    top: -12px;
+    display: block;
+}
+
+/* CHUYEN MUC */
+.chuyen-muc {
+    margin: 0 0 12px;
+    scroll-margin-top: 12px;
+}
+
+.thanh-chuyen-muc {
+    margin: 0 0 10px;
+    padding: 7px 12px;
+    border-radius: 3px;
+    background: #1668C1;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.25;
+}
+
+/* BAI VIET NHO */
+.bai-nho {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 16px;
+    align-items: start;
+    min-height: 116px;
+    padding: 5px 0 10px;
+}
+
+.thong-tin-bai h3 {
+    margin: 0 0 5px;
+    color: #1668C1;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.35;
+}
+
+.thong-tin-bai p {
+    margin: 0;
+    color: #263746;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.bai-nho img {
+    display: block;
+    width: 140px;
+    height: 92px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* LIEN KET VE DAU TRANG */
+.ve-dau-trang {
+    display: inline-block;
+    margin-top: 2px;
+    color: #1668C1;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.ve-dau-trang:hover,
+.ve-dau-trang:focus { text-decoration: underline; }
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    body { padding: 10px; }
+
+    .khung-chinh { grid-template-columns: 1fr; }
+
+    .menu-doc {
+        border-right: 0;
+        border-bottom: 1px solid #dce6f2;
+    }
+
+    .menu-doc a {
+        display: inline-block;
+        margin-right: 14px;
+    }
+
+    .noi-dung-chinh { padding: 14px; }
+}
+
+@media (max-width: 420px) {
+    .bai-nho {
+        grid-template-columns: 1fr 110px;
+        gap: 10px;
+    }
+
+    .bai-nho img {
+        width: 110px;
+        height: 82px;
+    }
+
+    .dau-trang h1 { font-size: 21px; }
+}

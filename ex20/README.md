@@ -4,19 +4,7 @@
 Bài thực hành xây dựng phòng thí nghiệm thử nghiệm 13 hiệu ứng ảnh bằng HTML5, CSS3 Filter, Transform và SVG Filter.
 Giao diện gồm khu vực xem trước ảnh, dòng chữ nghệ thuật và hai hàng nút điều khiển.
 
-## Cấu trúc thư mục
-```text
-cse122-ma-sinh-vien/
-├── .gitignore
-├── README.md
-└── ex20/
-    ├── index.html
-    ├── css/
-    │   └── style.css
-    └── images/
-        ├── hoahong.gif
-        └── rose-source.png
-```
+
 
 ## Cách chạy
 1. Giải nén repository vào máy tính.
@@ -44,11 +32,6 @@ cse122-ma-sinh-vien/
 - CSS3: bố cục, màu sắc, hiệu ứng, responsive và transition.
 - SVG: bộ lọc biến dạng sóng.
 - JavaScript thuần: cập nhật hiệu ứng và trạng thái nút được chọn.
-
-## Tác giả
-- Họ và tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Lớp: [Điền lớp]
 
 ## Ảnh demo
 Ảnh chụp giao diện sau khi mở `ex20/index.html` được lưu tại `ex20/images/demo.png`.

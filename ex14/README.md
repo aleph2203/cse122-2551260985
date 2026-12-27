@@ -51,13 +51,7 @@ cse122-ma-sinh-vien/
 5. Đồng bằng sông Cửu Long – Vựa lúa, miệt vườn sông nước trù phú miền Nam.
 6. Động Phong Nha – Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới.
 
-## 6. Tác giả
-
-- Họ và tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Môn học: CSE122 – Lập trình Web
-
-## 7. Ảnh demo
+## 6. Ảnh demo
 
 Ảnh chụp giao diện nằm tại `ex14/screenshots/ket-qua.png`.
 

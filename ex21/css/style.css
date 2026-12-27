@@ -1,0 +1,105 @@
+/* Bài 21 - Bố cục cổng thông tin 4 vùng với CSS Grid Areas */
+:root {
+  --banner-red: #C62828;
+  --menu-red-dark: #8E0000;
+  --topic-yellow: #FFE082;
+  --page-background: #ffffff;
+  --text-color: #333333;
+  --border-color: #e5e7eb;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  color: var(--text-color);
+  background: var(--page-background);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.page-layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 200px 1fr 160px;
+  grid-template-rows: 76px minmax(560px, 1fr);
+  grid-template-areas: "banner banner banner" "menu main qc";
+  max-width: 1440px;
+  margin: 0 auto;
+  background: #ffffff;
+}
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 20px;
+  color: #ffffff;
+  background-color: var(--banner-red);
+  background-image: url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.site-logo { display: block; width: 64px; height: 64px; object-fit: contain; flex: 0 0 64px; }
+.banner h1 { margin: 0; font-size: 22px; line-height: 1.25; font-weight: 700; }
+.menu-doc {
+  grid-area: menu;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to bottom, var(--banner-red), var(--menu-red-dark));
+}
+.menu-doc a {
+  display: block;
+  padding: 13px 14px;
+  color: #ffffff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,.22);
+  font-size: 13px;
+  transition: background-color 180ms ease, padding-left 180ms ease;
+}
+.menu-doc a:hover, .menu-doc a:focus-visible {
+  padding-left: 19px;
+  background: rgba(0,0,0,.18);
+  outline: none;
+}
+.main-content { grid-area: main; min-width: 0; padding: 22px 18px; background: #ffffff; }
+.main-content h2 { margin: 0 0 14px; color: var(--banner-red); font-size: 22px; }
+.topic-menu {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  margin-bottom: 20px; padding: 11px 14px; border-radius: 5px;
+  background: var(--topic-yellow); color: #5d4037;
+}
+.topic-menu a { color: #5d4037; font-weight: 600; text-decoration: none; }
+.topic-menu a:hover, .topic-menu a:focus-visible { text-decoration: underline; }
+.content-panel {
+  min-height: 170px; padding: 22px 18px; border: 1px solid var(--border-color);
+  border-radius: 5px; background: #ffffff; box-shadow: 0 1px 4px rgba(0,0,0,.05);
+}
+.content-panel h3 { margin: 0 0 24px; font-size: 15px; font-weight: 600; }
+.welcome-message { text-align: center; font-size: 14px; }
+.welcome-message p { margin: 3px 0; }
+.quang-cao {
+  grid-area: qc; display: flex; flex-direction: column; align-items: center;
+  gap: 14px; padding: 18px 0; background: #ffffff;
+}
+.quang-cao a, .quang-cao img { display: block; width: 160px; max-width: 100%; }
+.quang-cao img { height: 180px; object-fit: cover; border: 1px solid #e5e7eb; }
+
+@media (max-width: 700px) {
+  .page-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto minmax(360px, auto) auto;
+    grid-template-areas: "banner" "menu" "main" "qc";
+  }
+  .banner { min-height: 76px; padding: 10px 14px; }
+  .banner h1 { font-size: 18px; }
+  .site-logo { width: 52px; height: 52px; flex-basis: 52px; }
+  .menu-doc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .menu-doc a { padding: 11px 10px; }
+  .main-content { padding: 20px 14px; }
+  .quang-cao { flex-direction: row; justify-content: center; flex-wrap: wrap; padding: 14px; }
+}
+@media (max-width: 420px) {
+  .menu-doc { grid-template-columns: 1fr; }
+  .banner h1 { font-size: 16px; }
+  .topic-menu { gap: 6px; font-size: 13px; }
+}

@@ -48,19 +48,14 @@ cse122-ma-sinh-vien/
 - Tự động cập nhật số công việc chưa hoàn thành sau mỗi thao tác.
 - Hỗ trợ thêm công việc bằng phím Enter.
 
-## 6. Tác giả
 
-- Họ và tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Môn học: CSE122 – Lập trình Web
-
-## 7. Ảnh demo
+## 6. Ảnh demo
 
 Ảnh giao diện được lưu tại `ex16/screenshots/ket-qua.png`.
 
 ![Giao diện ứng dụng To-do List](ex16/screenshots/ket-qua.png)
 
-## 8. Ghi chú
+## 7. Ghi chú
 
 Dữ liệu công việc được lưu trong mảng JavaScript trong phiên chạy hiện tại. Khi tải lại trang, danh sách trở về dữ liệu mẫu ban đầu; đề bài không yêu cầu lưu dữ liệu lâu dài.
 

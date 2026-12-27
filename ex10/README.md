@@ -38,12 +38,8 @@ cse122-ma-sinh-vien/
 - Nút gửi dùng nền `#0f766e`; nút nhập lại dùng nền `#e2e8f0`.
 - Có media query để chuyển các hàng hai cột thành một cột trên màn hình nhỏ.
 
-## 6. Tác giả
-- Họ và tên: [Điền họ tên sinh viên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Môn học: HTML5 cơ bản và thẻ ngữ nghĩa
 
-## 7. Ảnh demo
+## 6. Ảnh demo
 Ảnh chụp kết quả giao diện được lưu trong `ex10/screenshots/ket-qua.png`.
 
 ![Ảnh demo biểu mẫu liên hệ](ex10/screenshots/ket-qua.png)

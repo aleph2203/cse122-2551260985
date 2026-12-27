@@ -49,13 +49,7 @@ cse122-ma-sinh-vien/
 - Biểu mẫu: viền `2px solid #1565C0`, bo góc 8px, Flexbox, gap 10px, căn giữa.
 - Ảnh nền `images/Nen.gif` được lặp lại trên trang.
 
-## 6. Tác giả
-
-- Họ và tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Môn học: CSE122 – Lập trình Web
-
-## 7. Ảnh demo
+## 6. Ảnh demo
 
 Ảnh demo giao diện nằm tại `ex12/screenshots/ket-qua.png`.
 

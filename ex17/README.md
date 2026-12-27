@@ -5,20 +5,6 @@
 Trang web mô phỏng biểu mẫu đăng ký tài khoản theo giao diện mẫu trong đề bài.
 Dữ liệu được kiểm tra ở phía trình duyệt bằng JavaScript.
 
-## Cấu trúc thư mục
-```text
-cse122-ma-sinh-vien/
-├── .gitignore
-├── README.md
-└── ex17/
-    ├── index.html
-    ├── css/
-    │   └── style.css
-    ├── js/
-    │   └── script.js
-    └── images/
-        └── demo.png
-```
 
 ## Chức năng
 - Họ và tên không được để trống và phải có ít nhất 2 ký tự.
@@ -48,11 +34,3 @@ Không cần cài đặt thư viện hoặc chạy máy chủ riêng.
 - CSS3: định dạng giao diện và trạng thái hợp lệ/lỗi.
 - JavaScript: kiểm tra dữ liệu phía trình duyệt.
 
-## Tác giả
-- Họ và tên: [Điền họ và tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Lớp: [Điền lớp]
-
-## Ghi chú nộp bài
-Thay `ma-sinh-vien` trong tên thư mục bằng mã sinh viên thật trước khi nộp.
-Kiểm tra lại thông tin tác giả trong README trước khi đẩy lên GitHub.

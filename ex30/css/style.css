@@ -1,0 +1,23 @@
+.sidebar {
+  width: 230px;
+}
+
+.progress {
+  --bs-progress-height: 6px;
+}
+
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .sidebar {
+    background-color: var(--bs-gray-900);
+  }
+
+  .card-header.bg-white {
+    background-color: var(--bs-card-bg);
+  }
+}

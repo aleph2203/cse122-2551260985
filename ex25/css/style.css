@@ -1,0 +1,57 @@
+:root {
+  --page-surface-bg: var(--bs-bg-1);
+  --card-surface-bg: var(--bs-bg-white);
+  --card-image-height: 180px;
+  --brand-primary: var(--bs-primary-bg);
+  --footer-bg: var(--bs-bg-black);
+  --footer-fg: var(--bs-fg-white);
+}
+
+body {
+  background-color: var(--page-surface-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1 0 auto;
+}
+
+.card-img-top {
+  height: var(--card-image-height);
+  object-fit: cover;
+}
+
+.destination-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-2px);
+}
+
+.destination-card .card-body .btn-outline {
+  margin-top: auto;
+}
+
+.drawer .nav-link {
+  cursor: pointer;
+}
+
+@media (max-width: 1023.98px) {
+  .drawer .navbar-nav {
+    width: 100%;
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light dark;
+  }
+
+  .hero-banner.bg-white {
+    background-color: var(--bs-bg-body);
+  }
+}

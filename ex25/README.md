@@ -35,12 +35,3 @@ cse122-<ma-sinh-vien>/
 ## 5. Ảnh minh họa
 Ảnh demo nằm trong `ex25/images/demo.png`.
 Ba ảnh địa danh được cắt từ hình minh họa giao diện mục tiêu ở trang 1 của PDF đề bài để giữ bố cục và sắc thái gần ảnh mẫu. Đây là ảnh độ phân giải tham khảo, không phải bộ ảnh gốc độ phân giải cao.
-
-## 6. Tác giả
-- Họ và tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Lớp: [Điền lớp]
-
-## 7. Ghi chú
-Thư mục gốc cần được đổi tên thành `cse122-<ma sinh viên>` theo quy chuẩn nộp bài.
-Không đưa file PDF đề bài vào thư mục nộp.

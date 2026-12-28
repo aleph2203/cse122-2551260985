@@ -1,0 +1,71 @@
+:root {
+  --page-padding-y: 2.5rem;
+  --page-surface-bg: var(--bs-bg-1);
+  --card-surface-bg: var(--bs-bg-body);
+  --card-border-radius: 0.75rem;
+  --table-cell-y: 0.5rem;
+  --table-cell-x: 0.5rem;
+  --primary-accent: var(--bs-primary-bg);
+  --success-accent: var(--bs-success-bg);
+  --warning-accent: var(--bs-warning-bg);
+  --pagination-gap-top: 0.625rem;
+}
+
+body {
+  background-color: var(--page-surface-bg);
+  min-height: 100vh;
+}
+
+.page-wrapper {
+  padding-block: var(--page-padding-y);
+}
+
+.card {
+  background-color: var(--card-surface-bg);
+  border-radius: var(--card-border-radius);
+}
+
+.table {
+  --bs-table-cell-padding-y: var(--table-cell-y);
+  --bs-table-cell-padding-x: var(--table-cell-x);
+  margin-bottom: 0;
+}
+
+.table-responsive {
+  -webkit-overflow-scrolling: touch;
+}
+
+.table th,
+.table td {
+  white-space: nowrap;
+}
+
+.pagination-nav {
+  margin-top: var(--pagination-gap-top);
+}
+
+.page-link {
+  user-select: none;
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --page-padding-y: 1.25rem;
+  }
+
+  .card-header-row {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light dark;
+  }
+
+  .table thead[data-bs-theme="dark"] th {
+    background-color: var(--bs-gray-900);
+    border-bottom-color: var(--bs-gray-700);
+  }
+}

@@ -34,10 +34,5 @@ ex24/
 - Giá dùng cỡ chữ `36px`, đơn vị giá dùng cỡ chữ `14px` và màu `#64748b`.
 - Ở màn hình rộng tối đa `768px`, lưới chuyển thành một cột và bỏ hiệu ứng nâng gói Pro.
 
-## 6. Tác giả
-- Họ và tên: [Điền họ tên]
-- Mã sinh viên: [Điền mã sinh viên]
-- Lớp: [Điền lớp]
 
-## 7. Ảnh demo
 ![Ảnh demo giao diện Bài 24](ex24/images/demo.png)

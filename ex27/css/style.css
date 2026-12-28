@@ -1,0 +1,51 @@
+:root {
+  --page-padding-y: 2rem;
+  --page-surface-bg: var(--bs-bg-1);
+  --heading-accent: var(--bs-danger-fg);
+  --card-image-height: 175px;
+  --accordion-accent: var(--bs-primary-bg);
+}
+
+body {
+  background-color: var(--page-surface-bg);
+  min-height: 100vh;
+}
+
+.page-wrapper {
+  padding-block: var(--page-padding-y);
+}
+
+.section-heading {
+  color: var(--heading-accent);
+  font-weight: 500;
+  margin-bottom: 1.25rem;
+}
+
+.card-img-top {
+  height: var(--card-image-height);
+  object-fit: cover;
+}
+
+.destination-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-2px);
+}
+
+.accordion-item[open] > .accordion-header .accordion-icon {
+  transform: rotate(180deg);
+}
+
+@media (max-width: 575.98px) {
+  :root {
+    --page-padding-y: 1.25rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light dark;
+  }
+}
